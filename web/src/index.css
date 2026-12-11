@@ -2,9 +2,9 @@
   --bg: #080a07;
   --line: #262922;
   --line-strong: #45483f;
-  --ink: #f0eee7;
-  --ink-muted: #c8c6be;
-  --ink-dim: #9b9d94;
+  --ink: #f5f3ec;
+  --ink-muted: #dcdad2;
+  --ink-dim: #b0b1a7;
   --lime: #c6ed4d;
   --warm: #e0a374;
   --red: #e07870;
@@ -63,7 +63,8 @@ code {
 
 .muted-sm {
   color: var(--ink-muted);
-  font-size: 0.95rem;
+  font-size: 1rem;
+  font-weight: 700;
 }
 
 .accent-lime {
@@ -221,7 +222,8 @@ code {
 
 .tool-index {
   display: block;
-  font-size: 0.7rem;
+  font-size: 0.72rem;
+  font-weight: 600;
   letter-spacing: 0.1em;
   color: var(--ink-dim);
   text-transform: uppercase;
@@ -237,7 +239,8 @@ code {
 
 .module-desc {
   margin: 0;
-  font-size: 1.12rem;
+  font-size: 1.15rem;
+  font-weight: 700;
   line-height: 1.45;
   color: var(--ink-muted);
   max-width: 42ch;
@@ -334,7 +337,8 @@ code {
 
 .page-lead {
   margin: 0;
-  font-size: 1.18rem;
+  font-size: 1.2rem;
+  font-weight: 700;
   line-height: 1.45;
   color: var(--ink-muted);
   max-width: 58ch;
@@ -355,7 +359,8 @@ code {
 }
 
 .field-label {
-  font-size: 0.7rem;
+  font-size: 0.72rem;
+  font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   color: var(--ink-dim);
@@ -412,7 +417,8 @@ code {
   flex-wrap: wrap;
   align-items: center;
   gap: 14px;
-  font-size: 1rem;
+  font-size: 1.04rem;
+  font-weight: 700;
 }
 
 .text-link {
@@ -421,10 +427,11 @@ code {
   padding: 0;
   cursor: pointer;
   color: var(--ink-muted);
+  font-weight: 600;
   text-decoration: underline;
   text-underline-offset: 4px;
   text-decoration-color: var(--line-strong);
-  font-size: 0.88rem;
+  font-size: 0.92rem;
   transition: color 0.15s ease, text-decoration-color 0.15s ease;
 }
 
@@ -554,8 +561,8 @@ code {
 }
 
 .binary-name {
-  font-size: 1.1rem;
-  font-weight: 500;
+  font-size: 1.14rem;
+  font-weight: 700;
 }
 
 .binary-op {
@@ -678,7 +685,8 @@ code {
 }
 
 .field-hint {
-  font-size: 1rem;
+  font-size: 1.04rem;
+  font-weight: 700;
   line-height: 1.4;
   color: var(--ink-muted);
 }
@@ -687,7 +695,8 @@ code {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-size: 1.08rem;
+  font-size: 1.1rem;
+  font-weight: 700;
   color: var(--ink);
   cursor: pointer;
   padding: 10px 0 4px;
@@ -824,7 +833,8 @@ code {
 }
 
 .trace-empty {
-  font-size: 1.1rem;
+  font-size: 1.12rem;
+  font-weight: 700;
   color: var(--ink-muted);
 }
 
@@ -926,8 +936,9 @@ code {
 
 .trace-caption {
   margin: 6px 0 0 28px;
-  font-size: 1.02rem;
-  line-height: 1.38;
+  font-size: 1.06rem;
+  font-weight: 700;
+  line-height: 1.4;
   color: var(--ink-muted);
 }
 
